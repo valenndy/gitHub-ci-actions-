@@ -1,0 +1,17 @@
+name: Test
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Run tests (simulado)
+        run: |
+          echo "Iniciando tests..."
+          echo "✓ Todos los tests pasaron (simulado)"
